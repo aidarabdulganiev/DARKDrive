@@ -14,9 +14,71 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#25202a 0,#08090d 48%);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f5f6f8;padding:env(safe-area-inset-top) 14px calc(24px + env(safe-area-inset-bottom))}
 main{max-width:560px;margin:auto}.head{display:flex;justify-content:space-between;align-items:center;padding:23px 4px 18px}.brand{font-size:30px;font-weight:950;font-style:italic;letter-spacing:-1.5px}.brand span{color:var(--red)}.tag{font-size:9px;letter-spacing:1.5px;color:var(--muted);margin-top:4px}.pill{border:1px solid #333640;border-radius:50px;padding:7px 10px;color:#b7bbc5;font-size:10px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:linear-gradient(145deg,#171920,#101116);border:1px solid #292c35;border-radius:17px;padding:14px;box-shadow:0 12px 25px #0004}.metric .ico{color:var(--red);font-size:22px}.small{font-size:10px;letter-spacing:1px;color:var(--muted);font-weight:750;margin:8px 0}.big{font-size:23px;font-weight:850;letter-spacing:-.5px}.sub{font-size:10px;color:var(--muted);margin-top:5px}.wide{grid-column:1/-1}.range{border-color:#54212b;background:linear-gradient(130deg,#241017,#111319)}.range .big{font-size:38px}.bar{height:7px;border-radius:9px;background:#292a30;margin:12px 0 7px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#b9001a,#ff3047);border-radius:9px}.section{font-size:11px;letter-spacing:1.2px;color:#a5a9b3;font-weight:800;margin-bottom:13px}.field{margin:11px 0}.field label{display:block;font-size:10px;color:var(--muted);font-weight:750;letter-spacing:.8px;margin-bottom:6px}.field input{width:100%;background:#090b10;border:1px solid #30333d;border-radius:10px;padding:13px;color:#fff;font-size:15px;outline:none}.field input:focus{border-color:var(--red)}.btn{display:block;width:100%;border:0;border-radius:12px;background:linear-gradient(100deg,#c90020,#f51b35);color:#fff;padding:15px;font-size:12px;font-weight:900;letter-spacing:.5px;margin-top:14px}.hint{font-size:10px;color:#858b97;line-height:1.5;margin-top:9px}.result{display:flex;justify-content:space-between;gap:10px;align-items:center}.result strong{font-size:25px}.warn{color:#ff5367}.foot{text-align:center;color:#626875;font-size:10px;margin:20px 0 8px}
-</style>
+  /* DARKDrive Night Highway */
+body {
+  background: #030405 !important;
+  overflow-x: hidden;
+}
+
+.night-road {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg,
+      #050609 0%,
+      #10151b 48%,
+      #08090c 100%);
+}
+
+.road {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 38%;
+  background: linear-gradient(#24282d,#050505);
+  transform: perspective(350px) rotateX(12deg);
+}
+
+.road::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 200%;
+  height: </style>
 </head>
-<body>
+<body><div class="night-road">
+  <div class="road"></div>
+
+  <div class="car">
+    <svg viewBox="0 0 400 150">
+      <path d="M25 95 L45 65 L105 48
+      L155 18 L285 18 L340 58
+      L375 75 L385 105 L370 120
+      L35 120 Z"
+      fill="#08090b" stroke="#555"
+      stroke-width="3"/>
+
+      <path d="M115 53 L165 25
+      L275 25 L325 62 Z"
+      fill="#101820" stroke="#444"
+      stroke-width="3"/>
+
+      <path d="M25 95 L65 95 L65 110
+      L25 110 Z" fill="#ed142f"/>
+
+      <path d="M340 85 L380 85 L380 105
+      L340 105 Z" fill="#ed142f"/>
+
+      <circle cx="95" cy="112" r="22"
+      fill="#050505" stroke="#777" stroke-width="5"/>
+
+      <circle cx="315" cy="112" r="22"
+      fill="#050505" stroke="#777" stroke-width="5"/>
+    </svg>
+  </div>
+</div>
 <main>
 <header class="head"><div><div class="brand">DARK<span>Drive</span> //</div><div class="tag">ПЛАНИРУЙ. ДВИГАЙСЯ. КОНТРОЛИРУЙ.</div></div><div class="pill">FUEL / ROUTE</div></header>
 <section class="grid">
